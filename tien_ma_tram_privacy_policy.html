@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính Sách Quyền Riêng Tư | Privacy Policy — Tiên Ma Trảm</title>
+  <meta name="description" content="Chính sách quyền riêng tư (Privacy Policy) cho ứng dụng trò chơi Tiên Ma Trảm (com.truyenfulldich.tienmatram.tien_ma_tram).">
+  <style>
+    :root {
+      --bg-color: #0d1117;
+      --card-bg: rgba(22, 27, 34, 0.85);
+      --border-color: rgba(255, 215, 0, 0.25);
+      --accent-gold: #ffd700;
+      --accent-cyan: #00e5ff;
+      --text-main: #e6edf3;
+      --text-muted: #8b949e;
+      --code-bg: #161b22;
+      --nav-hover: rgba(255, 215, 0, 0.12);
+      --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: var(--font-family);
+      line-height: 1.7;
+      padding: 24px 16px;
+      min-height: 100vh;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(255, 215, 0, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(0, 229, 255, 0.05) 0%, transparent 40%);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* Top Navigation & Language Switcher */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 30px;
+      padding: 4px;
+      backdrop-filter: blur(8px);
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 6px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-gold);
+      color: #0d1117;
+      box-shadow: 0 2px 8px rgba(255, 215, 0, 0.3);
+    }
+
+    /* Header Banner */
+    header {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent-gold), var(--accent-cyan), transparent);
+    }
+
+    .app-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      background: rgba(255, 215, 0, 0.15);
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+      border: 1px solid rgba(255, 215, 0, 0.3);
+    }
+
+    h1 {
+      font-size: 28px;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    .app-meta {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .app-meta span {
+      display: inline-block;
+      margin: 0 8px;
+    }
+
+    /* Main Card Content */
+    main {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-size: 20px;
+      color: var(--accent-cyan);
+      margin-top: 32px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 16px;
+      color: var(--accent-gold);
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 16px;
+      font-size: 15px;
+      color: #c9d1d9;
+    }
+
+    ul, ol {
+      margin-left: 24px;
+      margin-bottom: 16px;
+      font-size: 15px;
+      color: #c9d1d9;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text-main);
+    }
+
+    a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-gold);
+      text-decoration: underline;
+    }
+
+    .highlight-box {
+      background: rgba(255, 215, 0, 0.06);
+      border-left: 4px solid var(--accent-gold);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+      font-size: 14.5px;
+    }
+
+    .contact-box {
+      background: rgba(0, 229, 255, 0.06);
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .contact-email {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--accent-gold);
+      padding: 8px 18px;
+      background: rgba(255, 215, 0, 0.1);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 215, 0, 0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 0 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 10px;
+      }
+
+      header {
+        padding: 24px 16px;
+      }
+
+      main {
+        padding: 24px 16px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Top Bar with Language Switcher -->
+  <div class="top-bar">
+    <div style="color: var(--text-muted); font-size: 13px;">
+      📱 Ứng dụng / Application: <strong>Tiên Ma Trảm</strong>
+    </div>
+    <div class="lang-switcher">
+      <button class="lang-btn active" id="btn-vi" onclick="switchLang('vi')">Tiếng Việt 🇻🇳</button>
+      <button class="lang-btn" id="btn-en" onclick="switchLang('en')">English 🇬🇧</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="app-badge">Official Privacy Policy</div>
+    <h1 id="header-title">Chính Sách Quyền Riêng Tư</h1>
+    <div class="app-meta">
+      <span>Trò chơi: <strong>Tiên Ma Trảm</strong></span> | 
+      <span>Gói: <code>com.truyenfulldich.tienmatram.tien_ma_tram</code></span> | 
+      <span>Ngày cập nhật: <strong>13/09/2026</strong></span>
+    </div>
+  </header>
+
+  <!-- Content Container -->
+  <main>
+    <!-- ========================================== -->
+    <!-- PHIÊN BẢN TIẾNG VIỆT (VIETNAMESE) -->
+    <!-- ========================================== -->
+    <div id="section-vi" class="lang-section active">
+      <h2>1. Giới Thiệu</h2>
+      <p>
+        Chào mừng bạn đến với <strong>Tiên Ma Trảm</strong> (được phát triển và phát hành bởi <strong>Truyện Full Dịch</strong>). Chúng tôi cam kết bảo vệ sự riêng tư và bảo mật thông tin của người dùng khi trải nghiệm trò chơi này.
+      </p>
+      <p>
+        Chính sách quyền riêng tư này giải thích rõ ràng và minh bạch về cách chúng tôi thu thập, sử dụng và bảo vệ thông tin khi bạn tải xuống, cài đặt và chơi tựa game <strong>Tiên Ma Trảm</strong>.
+      </p>
+
+      <h2>2. Thông Tin Chúng Tôi Thu Thập</h2>
+      <div class="highlight-box">
+        <strong>Tuyên bố cốt lõi:</strong> Trò chơi <strong>Tiên Ma Trảm</strong> là tựa game ngoại tuyến (offline-first). Chúng tôi <strong>KHÔNG</strong> yêu cầu đăng ký tài khoản, <strong>KHÔNG</strong> thu thập họ tên, số điện thoại, danh bạ, vị trí GPS, micro, máy ảnh hay thông tin thanh toán cá nhân của bạn.
+      </div>
+
+      <h3>A. Dữ Liệu Lưu Trữ Cục Bộ Trên Thiết Bị (Local Storage)</h3>
+      <p>
+        Toàn bộ tiến trình tu tiên (thẻ bài đã mở, dị bảo, cấp độ cảnh giới tu vi, linh thạch, điểm số và các tùy chọn cài đặt âm thanh) được lưu trữ hoàn toàn cục bộ trên thiết bị của bạn thông qua hệ thống <code>SharedPreferences</code> của hệ điều hành. Dữ liệu này không được tải lên bất kỳ máy chủ cá nhân nào của chúng tôi.
+      </p>
+
+      <h3>B. Dữ Liệu Chẩn Đoán & Hiệu Năng Tự Động (Diagnostics & Analytics)</h3>
+      <p>
+        Nhằm nâng cao chất lượng trải nghiệm, phát hiện lỗi đứng máy và cân bằng sức mạnh thẻ bài, ứng dụng có tích hợp các dịch vụ tiêu chuẩn từ Google / Firebase:
+      </p>
+      <ul>
+        <li><strong>Firebase Crashlytics:</strong> Thu thập nhật ký báo cáo khi game gặp sự cố kỹ thuật (crash logs, phiên bản hệ điều hành, kiểu máy) để hỗ trợ lập trình viên sửa lỗi nhanh chóng.</li>
+        <li><strong>Firebase Analytics:</strong> Thu thập số liệu thống kê tổng hợp ẩn danh (số lượt chơi màn, tỷ lệ vượt ải, thời lượng phiên chơi) để tối ưu hóa lối chơi.</li>
+        <li><strong>Firebase Remote Config:</strong> Đồng bộ các thông số cấu hình trò chơi từ xa (tỷ lệ rơi bài, thông báo sự kiện, mã quà tặng giftcode, liên kết đọc truyện) mà không cần cập nhật toàn bộ ứng dụng.</li>
+      </ul>
+
+      <h2>3. Dịch Vụ Của Bên Thứ Ba</h2>
+      <p>
+        Ứng dụng sử dụng một số dịch vụ bên thứ ba có thể thu thập thông tin nhận dạng thiết bị ẩn danh theo chính sách riêng của họ:
+      </p>
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services</a>
+        </li>
+        <li>
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase & Firebase Crashlytics</a>
+        </li>
+      </ul>
+
+      <h2>4. Quyền Riêng Tư Của Trẻ Em (Children's Privacy)</h2>
+      <p>
+        Trò chơi <strong>Tiên Ma Trảm</strong> tuân thủ các quy chuẩn bảo vệ quyền riêng tư của trẻ em (bao gồm Đạo luật COPPA). Chúng tôi không cố ý thu thập bất kỳ thông tin nhận dạng cá nhân nào từ trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu theo quy định của quốc gia bạn). Nếu phát hiện thông tin cá nhân của trẻ em được gửi cho chúng tôi ngoài ý muốn, chúng tôi sẽ tiến hành xóa ngay lập tức.
+      </p>
+
+      <h2>5. Quyền Quản Lý & Xóa Dữ Liệu Của Người Dùng</h2>
+      <p>Bạn có toàn quyền kiểm soát dữ liệu của mình bất cứ lúc nào:</p>
+      <ul>
+        <li><strong>Xóa tiến trình game:</strong> Bạn có thể chủ động xóa dữ liệu tiến trình chơi bằng cách chọn "Xóa Dữ Liệu / Clear Data" trong phần Cài đặt ứng dụng của điện thoại hoặc gỡ cài đặt ứng dụng khỏi thiết bị.</li>
+        <li><strong>Yêu cầu hỗ trợ xóa thông tin:</strong> Nếu bạn có bất kỳ thắc mắc hoặc muốn yêu cầu hỗ trợ liên quan đến dữ liệu chẩn đoán ẩn danh, vui lòng gửi email về hòm thư hỗ trợ của chúng tôi.</li>
+      </ul>
+
+      <h2>6. Bảo Mật Thông Tin</h2>
+      <p>
+        Chúng tôi đề cao tính bảo mật cho thiết bị của người chơi. Mọi kết nối trao đổi dữ liệu với các dịch vụ Google Firebase đều được mã hóa bằng giao thức bảo mật tiêu chuẩn ngành (HTTPS / TLS).
+      </p>
+
+      <h2>7. Thay Đổi Chính Sách Quyền Riêng Tư</h2>
+      <p>
+        Chúng tôi có thể cập nhật Chính Sách Quyền Riêng Tư này theo định kỳ để phản ánh các cải tiến về tính năng hoặc tuân thủ các quy định pháp luật mới nhất. Mọi thay đổi sẽ có hiệu lực ngay khi được đăng tải trên trang này.
+      </p>
+
+      <div class="contact-box">
+        <h3>Thông Tin Liên Hệ & Khiếu Nại</h3>
+        <p>Mọi câu hỏi, ý kiến đóng góp hoặc thắc mắc về Chính Sách Quyền Riêng Tư, xin vui lòng gửi thư điện tử đến:</p>
+        <a href="mailto:truyenfulldich@gmail.com" class="contact-email">truyenfulldich@gmail.com</a>
+        <p style="margin-top: 10px; font-size: 13px; color: var(--text-muted);">
+          Đơn vị phát triển: <strong>Truyện Full Dịch</strong> • Trò chơi: <strong>Tiên Ma Trảm</strong>
+        </p>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PHIÊN BẢN TIẾNG ANH (ENGLISH) -->
+    <!-- ========================================== -->
+    <div id="section-en" class="lang-section">
+      <h2>1. Introduction</h2>
+      <p>
+        Welcome to <strong>Tiên Ma Trảm</strong> (developed and published by <strong>Truyện Full Dịch</strong>). We are firmly committed to protecting your privacy and ensuring a secure experience for all players.
+      </p>
+      <p>
+        This Privacy Policy explains clearly how we handle information when you download, install, and play the mobile game <strong>Tiên Ma Trảm</strong> (Package Name: <code>com.truyenfulldich.tienmatram.tien_ma_tram</code>).
+      </p>
+
+      <h2>2. Information We Collect</h2>
+      <div class="highlight-box">
+        <strong>Core Statement:</strong> <strong>Tiên Ma Trảm</strong> is an offline-first rogue-like card game. We <strong>DO NOT</strong> require an account registration, and we <strong>DO NOT</strong> collect personal identifiers such as your real name, phone number, address, contacts, precise GPS location, microphone, camera, or payment card details.
+      </div>
+
+      <h3>A. Local Storage on Your Device</h3>
+      <p>
+        All gameplay progress (cards unlocked, relics collected, cultivation realm tiers, spirit stones, high scores, and sound/haptic preferences) is stored locally on your device using the platform's native storage mechanism (<code>SharedPreferences</code>). This data is not stored on or transmitted to any private servers owned by us.
+      </p>
+
+      <h3>B. Anonymous Diagnostics & Analytics</h3>
+      <p>
+        To maintain game stability, balance card combat dynamics, and resolve technical issues, the game integrates industry-standard SDKs provided by Google Firebase:
+      </p>
+      <ul>
+        <li><strong>Firebase Crashlytics:</strong> Collects non-personally identifiable crash reports, stack traces, and device OS/hardware specifications when a bug or crash occurs.</li>
+        <li><strong>Firebase Analytics:</strong> Collects aggregated, pseudonymous metrics (such as battle encounter completion rates and game session lengths) to help optimize game balance.</li>
+        <li><strong>Firebase Remote Config:</strong> Delivers remote configuration parameters (game balance constants, novel portal links, and giftcode verifications) seamlessly without requiring a full app re-install.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <p>
+        The application makes use of third-party services that may collect information used to identify your device pseudonymously in accordance with their respective privacy policies:
+      </p>
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services</a>
+        </li>
+        <li>
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase & Firebase Crashlytics</a>
+        </li>
+      </ul>
+
+      <h2>4. Children’s Privacy</h2>
+      <p>
+        <strong>Tiên Ma Trảm</strong> complies with global child privacy regulations, including the Children’s Online Privacy Protection Act (COPPA). We do not knowingly collect personal information from children under the age of 13. If we become aware that personal information from a child under 13 has inadvertently been transmitted to us, we take immediate measures to delete such data from our records.
+      </p>
+
+      <h2>5. User Rights & Data Deletion</h2>
+      <p>You have full ownership and control over your data:</p>
+      <ul>
+        <li><strong>Local Data Reset:</strong> You can completely erase your game save data at any time by selecting "Clear Data / Storage" in your device's Application Settings or by uninstalling the game.</li>
+        <li><strong>Data Inquiries & Requests:</strong> If you have any inquiries regarding anonymous analytical metrics or wish to submit a data request, you can contact us directly via email.</li>
+      </ul>
+
+      <h2>6. Security</h2>
+      <p>
+        We value the trust you place in us. All network communications involving Firebase Remote Config or analytical diagnostics are encrypted during transit via modern, secure cryptographic protocols (TLS/HTTPS).
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect enhancements in game features or changes in applicable regulatory requirements. Any updates will be effective immediately upon publication on this page.
+      </p>
+
+      <div class="contact-box">
+        <h3>Contact & Support</h3>
+        <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please feel free to contact us at:</p>
+        <a href="mailto:truyenfulldich@gmail.com" class="contact-email">truyenfulldich@gmail.com</a>
+        <p style="margin-top: 10px; font-size: 13px; color: var(--text-muted);">
+          Developer: <strong>Truyện Full Dịch</strong> • Game: <strong>Tiên Ma Trảm</strong>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <strong>Truyện Full Dịch</strong>. All rights reserved. Tiên Ma Trảm.</p>
+    <p style="margin-top: 4px;">Hosted on GitHub Pages • Contact: <a href="mailto:truyenfulldich@gmail.com">truyenfulldich@gmail.com</a></p>
+  </footer>
+</div>
+
+<script>
+  function switchLang(lang) {
+    const viSection = document.getElementById('section-vi');
+    const enSection = document.getElementById('section-en');
+    const btnVi = document.getElementById('btn-vi');
+    const btnEn = document.getElementById('btn-en');
+    const headerTitle = document.getElementById('header-title');
+
+    if (lang === 'en') {
+      viSection.classList.remove('active');
+      enSection.classList.add('active');
+      btnVi.classList.remove('active');
+      btnEn.classList.add('active');
+      headerTitle.textContent = "Privacy Policy";
+      document.documentElement.lang = "en";
+    } else {
+      enSection.classList.remove('active');
+      viSection.classList.add('active');
+      btnEn.classList.remove('active');
+      btnVi.classList.add('active');
+      headerTitle.textContent = "Chính Sách Quyền Riêng Tư";
+      document.documentElement.lang = "vi";
+    }
+  }
+
+  // Auto-detect browser language if English
+  (function() {
+    try {
+      const userLang = navigator.language || navigator.userLanguage;
+      if (userLang && userLang.toLowerCase().startsWith('en')) {
+        switchLang('en');
+      }
+    } catch (e) {}
+  })();
+</script>
+
+</body>
+</html>
